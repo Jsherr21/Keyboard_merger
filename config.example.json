@@ -1,0 +1,9 @@
+{
+  "device_1": "HID Keyboard Device",
+  "device_2": "Bluetooth Numpad",
+  "notes": {
+    "device_1": "Your main keyboard - typically has all letters, numbers, and modifier keys",
+    "device_2": "Your numpad or secondary keyboard - typically numeric keys",
+    "instructions": "Run 'python keyboard_merger.py detect' to find your device names"
+  }
+}
